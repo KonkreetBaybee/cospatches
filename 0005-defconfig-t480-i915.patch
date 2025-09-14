@@ -1,0 +1,19 @@
+--- a/arch/x86/configs/x86_64_defconfig
++++ b/arch/x86/configs/x86_64_defconfig
+@@ -277,3 +277,16 @@
+ CONFIG_EARLY_PRINTK_DBGP=y
+ CONFIG_DEBUG_BOOT_PARAMS=y
+ CONFIG_DEBUG_ENTRY=y
++
++# ===================================================================
++# T480: t480-i915
++# ===================================================================
++# Intel iGPU defaults
++CONFIG_DRM=y
++CONFIG_DRM_I915=y
++CONFIG_DRM_I915_GVT=n
++CONFIG_DRM_KMS_HELPER=y
++CONFIG_BACKLIGHT_CLASS_DEVICE=y
++CONFIG_DRM_I915_FORCE_PROBE=""
++CONFIG_DRM_I915_PANEL=y
++CONFIG_DRM_I915_DP_FORCE_AUDIO=y

@@ -1,0 +1,22 @@
+--- a/PKGBUILD
++++ b/PKGBUILD
+@@ -274,6 +274,19 @@
+ : "${_makexconfig:=yes}"
+ : "${_cc_harder:=no}"
+ : "${_HZ_ticks:=250}"
++: "${_preempt:=voluntary}"
++: "${_tickrate:=idle}"
++: "${_cpusched:=bore}"
++: "${_localmodcfg_path:="/home/arch/.config/modprobed.db"}"
++: "${_hugepage:=madvise}"
++: "${_processor_opt:=native}"
++: "${_use_llvm_lto:=none}"
++: "${_cachy_config:=yes}"
++: "${_localmodcfg:=yes}"
++: "${_per_gov:=yes}"
++: "${_makexconfig:=yes}"
++: "${_cc_harder:=no}"
++: "${_HZ_ticks:=250}"
+ prepare() {
+     cd "$_srcname"
+ 

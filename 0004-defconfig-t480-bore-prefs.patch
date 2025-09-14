@@ -1,0 +1,32 @@
+--- a/arch/x86/configs/x86_64_defconfig
++++ b/arch/x86/configs/x86_64_defconfig
+@@ -277,3 +277,29 @@
+ CONFIG_EARLY_PRINTK_DBGP=y
+ CONFIG_DEBUG_BOOT_PARAMS=y
+ CONFIG_DEBUG_ENTRY=y
++
++# ===================================================================
++# T480: t480-bore-prefs
++# ===================================================================
++# BORE / latency prefs
++CONFIG_SCHED_BORE=y
++CONFIG_PREEMPT=y
++CONFIG_PREEMPT_VOLUNTARY=y
++CONFIG_PREEMPT_NONE=n
++CONFIG_TICK_CPU_ACCOUNTING=y
++CONFIG_NO_HZ_IDLE=y
++CONFIG_HZ_250=y
++CONFIG_HZ=250
++
++CONFIG_TRANSPARENT_HUGEPAGE=y
++CONFIG_TRANSPARENT_HUGEPAGE_ALWAYS=n
++CONFIG_TRANSPARENT_HUGEPAGE_MADVISE=y
++
++CONFIG_MQ_IOSCHED_DEADLINE=y
++CONFIG_MQ_IOSCHED_KYBER=y
++
++CONFIG_SCHED_AUTOGROUP=y
++CONFIG_ZSWAP=y
++CONFIG_ZSWAP_COMPRESSOR_DEFAULT_LZ4=y
++CONFIG_ZPOOL=y
++CONFIG_Z3FOLD=y

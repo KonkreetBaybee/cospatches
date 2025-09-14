@@ -1,0 +1,18 @@
+--- a/arch/x86/configs/x86_64_defconfig
++++ b/arch/x86/configs/x86_64_defconfig
+@@ -277,3 +277,15 @@
+ CONFIG_EARLY_PRINTK_DBGP=y
+ CONFIG_DEBUG_BOOT_PARAMS=y
+ CONFIG_DEBUG_ENTRY=y
++
++# ===================================================================
++# T480: t480-efi-boot
++# ===================================================================
++# EFI runtime + efivars built-in
++CONFIG_EFI=y
++CONFIG_EFI_STUB=y
++CONFIG_EFI_VARS=y
++CONFIG_EFIVAR_FS=y
++CONFIG_EFI_PARTITION=y
++CONFIG_FB_EFI=y
++CONFIG_EFI_MIXED=y

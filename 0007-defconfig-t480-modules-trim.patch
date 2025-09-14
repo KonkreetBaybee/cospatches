@@ -1,0 +1,21 @@
+--- a/arch/x86/configs/x86_64_defconfig
++++ b/arch/x86/configs/x86_64_defconfig
+@@ -277,3 +277,18 @@
+ CONFIG_EARLY_PRINTK_DBGP=y
+ CONFIG_DEBUG_BOOT_PARAMS=y
+ CONFIG_DEBUG_ENTRY=y
++
++# ===================================================================
++# T480: t480-modules-trim
++# ===================================================================
++# Trim obvious legacy
++CONFIG_INPUT_PCSPKR=n
++CONFIG_SND_PCSP=n
++CONFIG_PARPORT=n
++CONFIG_PARPORT_PC=n
++CONFIG_IEEE1394=n
++CONFIG_MINIX_FS=n
++CONFIG_UFS_FS=n
++CONFIG_HFS_FS=n
++CONFIG_HFSPLUS_FS=n
++CONFIG_JFFS2_FS=n
